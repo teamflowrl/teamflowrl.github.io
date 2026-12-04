@@ -30,6 +30,7 @@ html[data-lang="en"] .zh{display:none} html[data-lang="zh"] .en{display:none}
 
 /* toggles */
 .toggles{position:fixed;top:14px;right:16px;z-index:50;display:flex;gap:8px}
+.toggles a.poinfra{display:inline-flex;align-items:center;gap:6px;font-family:"JetBrains Mono",monospace;font-size:12px;background:var(--btn);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 5px;opacity:.92;text-decoration:none}.toggles a.poinfra img{width:18px;height:18px;border-radius:4px}
 .toggles button{font-family:"JetBrains Mono",monospace;font-size:12px;background:var(--btn);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;opacity:.92}
 
 /* layout */
@@ -78,7 +79,7 @@ footer{text-align:center;color:var(--faint);font-size:13px;padding:20px 0 40px}
 </style>
 </head>
 <body>
-<div class="toggles"><button id="lang">中文</button><button id="theme">Dark</button></div>
+<div class="toggles"><a class="poinfra" href="https://poinfra-ai.github.io/" title="POInfra research hub"><img src="assets/poinfra-icon.png" alt="">POInfra</a><button id="lang">中文</button><button id="theme">Dark</button></div>
 
 <section class="hero" id="top">
   <div class="slide on" data-plays="1"><video src="assets/hero.mp4" poster="assets/hero_poster.jpg" autoplay muted playsinline></video></div>
